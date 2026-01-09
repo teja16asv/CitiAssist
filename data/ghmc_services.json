@@ -1,0 +1,272 @@
+[
+  {
+    "service_id": "GHMC_TAX_01",
+    "title": "Property Tax Payment",
+    "department": "Revenue",
+    "keywords": ["tax", "property", "PTIN", "pay online", "dues", "online pay"],
+    "procedure": "1. Visit the GHMC portal. 2. Click 'Property Tax' and enter your PTIN. 3. Verify dues and property details. 4. Select payment method. 5. Download the receipt.",
+    "portal_link": "https://cdma.cgg.gov.in/CDMA_ARBS/CDMA_PG/GetPTDetails_Rebate",
+    "mock_status": "System Online. Next due date is July 31st. A 5% early bird rebate is available if paid before April 30th."
+  },
+  {
+    "service_id": "GHMC_LIC_02",
+    "title": "New Trade License Application",
+    "department": "Licensing",
+    "keywords": ["trade", "license", "new business", "renewal", "TIN", "commercial"],
+    "procedure": "1. Verify zoning regulations. 2. Log into the GHMC portal's trade license section. 3. Fill the application form, upload documents. 4. Pay the fee. Approval typically takes 7-15 working days.",
+    "portal_link": "https://cdma.cgg.gov.in/cdma_trade/NewTrade/SaveNewTrade",
+    "mock_status": "Application approval is currently facing a slight delay; current processing time is 10-20 working days."
+  },
+  {
+    "service_id": "GHMC_COMP_03",
+    "title": "Pothole / Road Damage Complaint",
+    "department": "Engineering / Maintenance",
+    "keywords": ["pothole", "road", "damage", "complaint", "issue", "21111111"],
+    "procedure": "Lodge a complaint via 1. The My GHMC Mobile App, or 2. The GHMC website complaint portal, or 3. Call the GHMC Helpline: 040-21111111. Ensure you get a reference/complaint ID.",
+    "portal_link": "http://210.212.212.123/ghmc/csp/home_csp",
+    "mock_status": "Engineering teams are currently prioritizing monsoon-related road issues. Estimated resolution time for major potholes is 72 hours."
+  },
+  {
+    "service_id": "GHMC_CERT_04",
+    "title": "Birth Certificate Application/Correction",
+    "department": "Vital Statistics",
+    "keywords": ["birth certificate", "newborn", "correction", "date of birth", "register"],
+    "procedure": "Apply online via the MeeSeva portal (or GHMC website). Requires hospital discharge summary and parents' IDs. Processing time varies by verification needs.",
+    "portal_link": "https://www.ghmc.gov.in/BirthCertificate",
+    "mock_status": "Standard application processing time is 7 working days, corrections take up to 21 days."
+  },
+  {
+    "service_id": "GHMC_CERT_05",
+    "title": "Death Certificate Application",
+    "department": "Vital Statistics",
+    "keywords": ["death certificate", "deceased", "register death", "meeseva"],
+    "procedure": "Apply online via MeeSeva portal. Requires doctor's certification and address proof of the deceased. Must be registered within 21 days of death.",
+    "portal_link": "https://www.ghmc.gov.in/deathcertificate",
+    "mock_status": "Processing time is 5 working days after successful submission of all documents."
+  },
+  {
+    "service_id": "GHMC_ADVT_06",
+    "title": "Advertisement / Hoarding Permission",
+    "department": "Advertisement & Town Planning",
+    "keywords": ["hoarding", "advertisement", "banner", "flexi", "permission", "fee"],
+    "procedure": "Submit application to the Town Planning Department with site plan and design layout. Fees are calculated based on size and location.",
+    "portal_link": "https://www.ghmc.gov.in/Advertisement",
+    "mock_status": "Approval requires physical site inspection, current inspection backlog is 10 days."
+  },
+  {
+    "service_id": "GHMC_PET_07",
+    "title": "Pet License Registration (Dog)",
+    "department": "Veterinary Department",
+    "keywords": ["pet license", "dog", "animal registration", "vaccination"],
+    "procedure": "Mandatory annual registration. Requires proof of anti-rabies vaccination. Apply via the GHMC Veterinary portal.",
+    "portal_link": "http://www.ghmc.gov.in/PetLicensing",
+    "mock_status": "Annual renewal period starts in April. Late fee applies after May 31st."
+  },
+  {
+    "service_id": "GHMC_WTR_08",
+    "title": "Water Connection Query (HMWSSB)",
+    "department": "Water Works (HMWSSB)",
+    "keywords": ["water connection", "HMWSSB", "new line", "billing", "sewage"],
+    "procedure": "For new connection, apply at the nearest HMWSSB office or use their online portal. For billing, use their customer portal.",
+    "portal_link": "https://www.hyderabadwater.gov.in/",
+    "mock_status": "HMWSSB is currently offering a temporary amnesty scheme for illegal water connections."
+  },
+  {
+    "service_id": "GHMC_BLDG_09",
+    "title": "Building Permission and Planning",
+    "department": "Town Planning",
+    "keywords": ["building permission", "TSbPASS", "planning", "construction", "sanction"],
+    "procedure": "All building permissions are processed through the TS-bPASS system. Requires submitting architectural plans and relevant documents online.",
+    "portal_link": "https://tsbpass.telangana.gov.in/",
+    "mock_status": "Applications for commercial buildings over 500 sq.m are taking longer than the 21-day standard."
+  },
+  {
+    "service_id": "GHMC_WEL_10",
+    "title": "Public Health and Sanitation Query",
+    "department": "Health and Sanitation",
+    "keywords": ["health", "sanitation", "fogging", "mosquitoes", "cleanliness"],
+    "procedure": "General queries regarding public health drives, fogging schedules, and sanitation programs can be directed to the Zonal Commissioner's office.",
+    "portal_link": "https://www.ghmc.gov.in/PublicHealth",
+    "mock_status": "Seasonal anti-mosquito fogging schedule is currently active in the western zone."
+  },
+  {
+    "service_id": "GHMC_WEL_11",
+    "title": "Old Age Pension Application (Aasara)",
+    "department": "Welfare / Social Security",
+    "keywords": ["pension", "old age", "Aasara", "welfare scheme", "financial aid"],
+    "procedure": "Apply through the nearest MeeSeva centre or District Welfare Office. Requires proof of age, address, and income certificate.",
+    "portal_link": "https://aasara.telangana.gov.in/",
+    "mock_status": "Processing time for new applications is currently 4-6 weeks after initial submission."
+  },
+  {
+    "service_id": "GHMC_BLDG_12",
+    "title": "Occupancy Certificate (OC) Application",
+    "department": "Town Planning",
+    "keywords": ["occupancy certificate", "OC", "completion certificate", "building approval"],
+    "procedure": "After completing construction, submit final plans and inspection requests via TS-bPASS. OC is mandatory for legal occupancy.",
+    "portal_link": "https://tsbpass.telangana.gov.in/",
+    "mock_status": "Inspection teams are booked for the next two weeks. Submit application ASAP."
+  },
+  {
+    "service_id": "GHMC_LIC_13",
+    "title": "Food License (FSSAI) Guidance",
+    "department": "Public Health (FSSAI State Level)",
+    "keywords": ["food license", "FSSAI", "restaurant permit", "food safety"],
+    "procedure": "Applications are submitted through the central FOSCOS portal, categorized by turnover (Registration, State License, Central License). GHMC health department performs inspections.",
+    "portal_link": "https://foscos.fssai.gov.in/",
+    "mock_status": "FSSAI Inspection camp for new applicants scheduled next month at the Zonal Office."
+  },
+  {
+    "service_id": "GHMC_TAX_14",
+    "title": "Vacant Land Tax (VLT) Payment",
+    "department": "Revenue",
+    "keywords": ["vacant land tax", "VLT", "empty plot", "land dues", "assessment"],
+    "procedure": "VLT is calculated based on the plot's area and current market value. Payment can be made online using the VLT number.",
+    "portal_link": "https://www.ghmc.gov.in/VLT/",
+    "mock_status": "VLT payment system is currently active. Last day for payment without penalty is September 30th."
+  },
+  {
+    "service_id": "GHMC_CERT_15",
+    "title": "Non-Availability of Birth Certificate (NABC)",
+    "department": "Vital Statistics",
+    "keywords": ["NABC", "non-availability", "no birth record", "late registration"],
+    "procedure": "If a birth was not registered within one year, obtain a non-availability certificate from the GHMC and then apply for registration via a local Magistrate.",
+    "portal_link": "https://www.ghmc.gov.in/nabc",
+    "mock_status": "Applications for NABC require affidavit and notary; processing time is 10 days."
+  },
+  {
+    "service_id": "GHMC_WEL_16",
+    "title": "Self-Help Group (SHG) Registration",
+    "department": "Urban Community Development (UCD)",
+    "keywords": ["SHG", "Self-Help Group", "women empowerment", "micro-finance", "UCD"],
+    "procedure": "Groups of 10-20 women can register with the UCD wing for access to government schemes, loans, and training.",
+    "portal_link": "https://www.ghmc.gov.in/UCD",
+    "mock_status": "New SHG registration drive launched for the southern zone this quarter."
+  },
+  {
+    "service_id": "GHMC_MAINT_17",
+    "title": "Maintenance of Parks and Green Spaces",
+    "department": "Urban Bio-Diversity (UBD)",
+    "keywords": ["park maintenance", "garden", "green space", "UBD", "horticulture"],
+    "procedure": "For queries or suggestions regarding park timing, cleanliness, or tree planting drives, contact the UBD division.",
+    "portal_link": "https://www.ghmc.gov.in/UBD",
+    "mock_status": "All major parks open from 5:30 AM to 8:30 PM. Free entry is currently implemented."
+  },
+  {
+    "service_id": "GHMC_ELEC_18",
+    "title": "Electric Vehicle (EV) Charging Station Installation Permit",
+    "department": "Electrical & Town Planning",
+    "keywords": ["EV charging", "electric vehicle", "charging station", "permit", "license"],
+    "procedure": "Requires a No Objection Certificate (NOC) from the Fire Department and approval from Town Planning for commercial setups.",
+    "portal_link": "https://www.tsepass.com/",
+    "mock_status": "Permit applications are being fast-tracked as part of the State EV Policy."
+  },
+  {
+    "service_id": "GHMC_LIC_19",
+    "title": "Shop and Establishment License (Renewal)",
+    "department": "Labour Department (State)",
+    "keywords": ["shop license", "establishment", "renewal", "labour act"],
+    "procedure": "Mandatory annual renewal process for shops and commercial establishments. Process is entirely online through the State Labour Portal.",
+    "portal_link": "https://labour.telangana.gov.in/home",
+    "mock_status": "Renewal deadline is end of financial year. Check penalty status."
+  },
+  {
+    "service_id": "GHMC_TAX_20",
+    "title": "Tax Exemption / Remission Guidance",
+    "department": "Revenue",
+    "keywords": ["tax exemption", "remission", "rebate", "waiver", "disabled", "senior citizen"],
+    "procedure": "Certain categories (e.g., properties owned by disabled persons, defense personnel) may qualify for tax exemption. Must submit a physical application with supporting documents.",
+    "portal_link": "https://www.ghmc.gov.in/revenue_guidance",
+    "mock_status": "Applications for exemption are reviewed quarterly; next review is scheduled in October."
+  },
+  {
+    "service_id": "GHMC_TAX_21",
+    "title": "Property Mutation (Title Transfer)",
+    "department": "Revenue",
+    "keywords": ["mutation", "title transfer", "property sale", "name change", "ownership change"],
+    "procedure": "Submit a formal application, along with the Sale Deed, Encumbrance Certificate (EC), and Property Tax receipts, to the Deputy Commissioner’s office for property title change in GHMC records.",
+    "portal_link": "https://www.ghmc.gov.in/Mutation",
+    "mock_status": "Mutation processing requires physical verification of documents; current estimate is 30 days."
+  },
+  {
+    "service_id": "GHMC_LIC_22",
+    "title": "Road Cutting Permission for Utilities",
+    "department": "Engineering / Maintenance",
+    "keywords": ["road cutting", "pipeline", "fiber cable", "utility work", "restoration"],
+    "procedure": "Obtain a No Objection Certificate (NOC) and submit a request to the GHMC Engineering Wing, outlining the location and duration of the cut. A security deposit for restoration is mandatory.",
+    "portal_link": "https://www.ghmc.gov.in/roadcutpermission",
+    "mock_status": "Permission usually granted within 7 working days, provided the restoration security deposit is paid."
+  },
+  {
+    "service_id": "GHMC_CERT_23",
+    "title": "Integrated Certificate (Caste, Income, Residence)",
+    "department": "Revenue (MeeSeva)",
+    "keywords": ["integrated certificate", "caste", "income", "residence", "meeseva", "e-seva"],
+    "procedure": "These essential certificates are applied for via the MeeSeva platform. Requires Aadhaar and supporting documents. Police/Field verification may be required.",
+    "portal_link": "https://ts.meeseva.telangana.gov.in/",
+    "mock_status": "Most certificates are delivered within 7-15 days, provided field verification is quick."
+  },
+  {
+    "service_id": "GHMC_WEL_24",
+    "title": "Kalyana Lakshmi / Shaadi Mubarak Scheme",
+    "department": "Welfare / Social Security",
+    "keywords": ["kalyana lakshmi", "shaadi mubarak", "marriage scheme", "financial assistance"],
+    "procedure": "A one-time financial aid scheme for weddings. Application must be submitted online before the marriage date. Income and date of birth proof required.",
+    "portal_link": "https://telanganaepass.cgg.gov.in/",
+    "mock_status": "Funds are sanctioned after the wedding date and post-verification. Check status online."
+  },
+  {
+    "service_id": "GHMC_PARK_25",
+    "title": "Community Hall / Function Hall Booking",
+    "department": "Zonal Office / Community Development",
+    "keywords": ["community hall", "function hall", "booking", "reservation", "rent"],
+    "procedure": "Check availability and book the GHMC-owned hall through the respective Zonal Commissioner's office or the official booking portal. Payment must be made in advance.",
+    "portal_link": "https://www.ghmc.gov.in/communityhalls",
+    "mock_status": "Availability is high during weekdays; weekend bookings must be made 2 months in advance."
+  },
+  {
+    "service_id": "GHMC_LIC_26",
+    "title": "Cinema / Theatre License Renewal",
+    "department": "Licensing",
+    "keywords": ["cinema license", "theatre permit", "entertainment tax", "renewal"],
+    "procedure": "Annual renewal is mandatory and involves inspections from the Fire Safety and Electrical departments before GHMC approval is granted.",
+    "portal_link": "https://www.ghmc.gov.in/cinemalicense",
+    "mock_status": "Inspection scheduling for the third quarter is underway. Renewals may take up to 45 days."
+  },
+  {
+    "service_id": "GHMC_MAINT_27",
+    "title": "Disposal of Construction & Demolition (C&D) Waste",
+    "department": "Sanitation / Waste Management",
+    "keywords": ["C&D waste", "construction debris", "demolition waste", "disposal fee"],
+    "procedure": "Bulk generators must contact GHMC to arrange for paid collection, or transport to designated C&D waste processing sites. Illegal dumping is penalized.",
+    "portal_link": "https://www.ghmc.gov.in/cdwaste",
+    "mock_status": "A new C&D processing plant has opened near Jeedimetla, reducing disposal costs."
+  },
+  {
+    "service_id": "GHMC_TAX_28",
+    "title": "Property Sub-Division Assessment",
+    "department": "Revenue",
+    "keywords": ["sub-division", "property partition", "assessment split", "tax split"],
+    "procedure": "When a property is legally partitioned, a request for sub-division of the tax assessment (PTIN) must be submitted with partition deeds to the GHMC.",
+    "portal_link": "https://www.ghmc.gov.in/subdivision",
+    "mock_status": "Requires a physical survey and document verification; estimate is 60 days."
+  },
+  {
+    "service_id": "GHMC_WEL_29",
+    "title": "Issuance of Disabled Person Certificate (SADAREM)",
+    "department": "Welfare / SADAREM",
+    "keywords": ["disabled certificate", "SADAREM", "handicap", "pension", "disability scheme"],
+    "procedure": "Register through the SADAREM portal. A physical medical board examination is scheduled to assess the degree of disability before the certificate is issued.",
+    "portal_link": "http://sadarem.telangana.gov.in/",
+    "mock_status": "Medical Board examination slots are currently filled; check portal for next available date."
+  },
+  {
+    "service_id": "GHMC_LIC_30",
+    "title": "Hawker / Vending Zone Permit",
+    "department": "Town Vending Committee (TVC)",
+    "keywords": ["hawker permit", "vending zone", "street vendor", "license TVC"],
+    "procedure": "Registration and allocation of vending spots in designated zones are managed by the Town Vending Committee (TVC) under GHMC guidelines.",
+    "portal_link": "https://www.ghmc.gov.in/tvc",
+    "mock_status": "New applications for the Central Zone are currently closed. Check next month for updates."
+  }
+]

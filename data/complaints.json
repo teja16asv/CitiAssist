@@ -1,0 +1,244 @@
+[
+  {
+    "grievance_id": "GRIEV_001",
+    "issue_type": "Sanitation and Garbage Collection",
+    "keywords": ["garbage", "waste", "dumping", "sanitation", "cleanliness", "dustbin"],
+    "channels": ["My GHMC App (Best)", "GHMC Website Portal", "Helpline: 040-21111111"],
+    "contact_info": "Contact the local Zonal Sanitation Officer.",
+    "mock_sla": "Resolution within 24 hours for missed collection; 48 hours for illegal dumping."
+  },
+  {
+    "grievance_id": "GRIEV_002",
+    "issue_type": "Street Lighting Failure",
+    "keywords": ["street light", "not working", "dark", "pillar box", "electrical"],
+    "channels": ["My GHMC App", "GHMC Website Portal"],
+    "contact_info": "GHMC Central Control Room: 040-21111111",
+    "mock_sla": "Faults are typically resolved within 72 hours (3 days) of reporting."
+  },
+  {
+    "grievance_id": "GRIEV_003",
+    "issue_type": "Stray Animals / Dog Catching",
+    "keywords": ["stray dog", "animal menace", "dog catching", "cattle", "rabies"],
+    "channels": ["GHMC Veterinary Department Helpline"],
+    "contact_info": "Veterinary Section Helpline: 000-00000000 (Replace with actual contact)",
+    "mock_sla": "Response team dispatched within 4 hours for emergency situations."
+  },
+  {
+    "grievance_id": "GRIEV_004",
+    "issue_type": "Illegal Construction / Encroachment",
+    "keywords": ["illegal construction", "unauthorized building", "encroachment", "setback violation"],
+    "channels": ["GHMC Town Planning Department (Online)", "Local Deputy Commissioner"],
+    "contact_info": "Lodge a written complaint with the Deputy Commissioner's office.",
+    "mock_sla": "Investigation initiated within 5 working days, with report generation in 15 days."
+  },
+  {
+    "grievance_id": "GRIEV_005",
+    "issue_type": "Drainage Overflow / Sewerage Blockage (HMWSSB)",
+    "keywords": ["drainage", "sewerage", "overflow", "manhole", "water logging", "pipeline"],
+    "channels": ["HMWSSB (Water Board) Helpline"],
+    "contact_info": "HMWSSB Customer Service: 155313 (Water Board)",
+    "mock_sla": "High-priority blockages are cleared within 12 hours."
+  },
+  {
+    "grievance_id": "GRIEV_006",
+    "issue_type": "Mosquito / Pest Control",
+    "keywords": ["mosquito", "pest control", "fogging", "dengue", "malaria"],
+    "channels": ["GHMC Public Health Department (Website)"],
+    "contact_info": "Contact the Zonal Health Officer.",
+    "mock_sla": "Fogging requests are added to the weekly schedule; high-incidence areas prioritized."
+  },
+  {
+    "grievance_id": "GRIEV_007",
+    "issue_type": "Encroachment on Footpath/Road",
+    "keywords": ["footpath", "encroachment", "hawker", "street vendor", "road block"],
+    "channels": ["GHMC Enforcement Wing (Website/Helpline)"],
+    "contact_info": "Enforcement, Vigilance and Disaster Management (EVDM) cell.",
+    "mock_sla": "Enforcement action generally initiated within 48-72 hours."
+  },
+  {
+    "grievance_id": "GRIEV_008",
+    "issue_type": "Tree Cutting / Maintenance",
+    "keywords": ["tree cutting", "branch", "tree fall", "horticulture", "park maintenance"],
+    "channels": ["GHMC Horticulture Department (Portal)"],
+    "contact_info": "GHMC Parks Division/Horticulture Officer.",
+    "mock_sla": "Emergency tree fall/danger removal within 4 hours. Maintenance is scheduled seasonally."
+  },
+  {
+    "grievance_id": "GRIEV_009",
+    "issue_type": "Illegal Water Tapping / Theft (HMWSSB)",
+    "keywords": ["water theft", "illegal tapping", "pipe burst", "leakage"],
+    "channels": ["HMWSSB Revenue Protection Cell (Confidential)"],
+    "contact_info": "HMWSSB Water Grievance Cell.",
+    "mock_sla": "Confidential reports are investigated immediately; field teams dispatched in 2 hours for bursts/leaks."
+  },
+  {
+    "grievance_id": "GRIEV_010",
+    "issue_type": "Property Tax Assessment Error",
+    "keywords": ["property tax", "assessment error", "wrong bill", "reassessment"],
+    "channels": ["GHMC Property Tax Portal (Online Grievance)", "Zonal Office"],
+    "contact_info": "Contact the Deputy Commissioner of the Revenue department.",
+    "mock_sla": "Reassessment process takes 15-30 days, subject to field verification."
+  },
+  {
+    "grievance_id": "GRIEV_011",
+    "issue_type": "Fallen Tree/Danger to Public",
+    "keywords": ["fallen tree", "tree fall", "emergency", "blockage", "danger"],
+    "channels": ["GHMC Emergency Cell", "Helpline: 040-21111111"],
+    "contact_info": "EVDM (Enforcement, Vigilance, and Disaster Management) control room.",
+    "mock_sla": "Immediate response (within 1 hour) if the tree is blocking traffic or threatening property."
+  },
+  {
+    "grievance_id": "GRIEV_012",
+    "issue_type": "Illegal Water Pumping (HMWSSB)",
+    "keywords": ["illegal pumping", "water theft", "motor pump", "HMWSSB"],
+    "channels": ["HMWSSB Vigilance and Enforcement"],
+    "contact_info": "HMWSSB Customer Service: 155313",
+    "mock_sla": "High-priority, confidential investigation launched within 24 hours."
+  },
+  {
+    "grievance_id": "GRIEV_013",
+    "issue_type": "Road Excavation / Trenching Not Restored",
+    "keywords": ["road cut", "excavation", "trenching", "not repaired", "digging"],
+    "channels": ["GHMC Engineering / Maintenance"],
+    "contact_info": "Local Zonal Engineer's office.",
+    "mock_sla": "Restoration work for minor cuts within 7 days; major trenches may take up to 2 weeks."
+  },
+  {
+    "grievance_id": "GRIEV_014",
+    "issue_type": "Noise Pollution Complaint",
+    "keywords": ["noise pollution", "loud speaker", "construction noise", "late night"],
+    "channels": ["Local Police Station (for loud speakers)", "GHMC (for construction)"],
+    "contact_info": "Police Control (100) for immediate noise issues; GHMC for construction violations.",
+    "mock_sla": "Police response is immediate. GHMC enforcement during business hours (9 AM - 6 PM)."
+  },
+  {
+    "grievance_id": "GRIEV_015",
+    "issue_type": "Missing Manhole Cover",
+    "keywords": ["manhole cover", "missing", "open gutter", "safety hazard", "danger"],
+    "channels": ["GHMC Emergency Cell / HMWSSB (if sewage related)"],
+    "contact_info": "GHMC Helpline: 040-21111111 (Prioritize safety complaints)",
+    "mock_sla": "Extremely high priority. Replacement team dispatched within 2 hours."
+  },
+  {
+    "grievance_id": "GRIEV_016",
+    "issue_type": "Unauthorized Banner/Poster Removal",
+    "keywords": ["unauthorized banner", "poster", "flexi", "defacement", "illegal advertisement"],
+    "channels": ["GHMC Enforcement Wing / Vigilance"],
+    "contact_info": "GHMC EVDM Cell.",
+    "mock_sla": "Removal teams target reported illegal material within 48 hours."
+  },
+  {
+    "grievance_id": "GRIEV_017",
+    "issue_type": "Non-Functional Public Toilet/Community Center",
+    "keywords": ["public toilet", "community center", "maintenance", "unclean"],
+    "channels": ["GHMC Sanitation Department / Local Ward Office"],
+    "contact_info": "Local Ward Commissioner's Office.",
+    "mock_sla": "Sanitation issues addressed within 24 hours."
+  },
+  {
+    "grievance_id": "GRIEV_018",
+    "issue_type": "Ration Card / PDS Grievance",
+    "department": "Civil Supplies Department",
+    "keywords": ["ration card", "PDS", "essential commodities", "supply grievance", "subsidy"],
+    "channels": ["Civil Supplies Department Helpline"],
+    "contact_info": "Civil Supplies Grievance Number: 1967",
+    "mock_sla": "Grievance status update within 7 working days."
+  },
+  {
+    "grievance_id": "GRIEV_019",
+    "issue_type": "Malfunctioning Traffic Signal",
+    "keywords": ["traffic signal", "malfunctioning", "not working", "lights out", "accident"],
+    "channels": ["Hyderabad Traffic Police Control Room"],
+    "contact_info": "Traffic Police Control: 100 or 040-27852482",
+    "mock_sla": "Immediate reporting to the Traffic Engineering department for repair; temporary manual regulation team dispatched immediately."
+  },
+  {
+    "grievance_id": "GRIEV_020",
+    "issue_type": "Passport / Visa Service Query (Guidance Only)",
+    "department": "Ministry of External Affairs (RPO)",
+    "keywords": ["passport", "visa", "regional passport office", "RPO", "police verification"],
+    "channels": ["RPO Citizen Service Center / Official Portal"],
+    "contact_info": "Regional Passport Office, Begumpet.",
+    "mock_sla": "Queries related to police verification (PV) can be escalated after 21 days."
+  },
+  {
+    "grievance_id": "GRIEV_021",
+    "issue_type": "Illegal Water Pumping (HMWSSB)",
+    "keywords": ["illegal pumping", "water theft", "motor pump", "HMWSSB"],
+    "channels": ["HMWSSB Vigilance and Enforcement"],
+    "contact_info": "HMWSSB Customer Service: 155313",
+    "mock_sla": "High-priority, confidential investigation launched within 24 hours."
+  },
+  {
+    "grievance_id": "GRIEV_022",
+    "issue_type": "Water Meter Tampering / Reading Error",
+    "keywords": ["water meter", "reading error", "meter tampering", "billing issue", "HMWSSB"],
+    "channels": ["HMWSSB Billing Grievance Portal", "Local HMWSSB Office"],
+    "contact_info": "HMWSSB Billing Section.",
+    "mock_sla": "Meter inspection scheduled within 7 days of reporting the error."
+  },
+  {
+    "grievance_id": "GRIEV_023",
+    "issue_type": "Damaged Traffic Signage / Street Name Board",
+    "keywords": ["sign board", "traffic sign", "street name board", "damaged", "missing"],
+    "channels": ["GHMC Engineering / Traffic Police"],
+    "contact_info": "GHMC Engineering Department.",
+    "mock_sla": "Non-critical replacement usually takes 10-15 days."
+  },
+  {
+    "grievance_id": "GRIEV_024",
+    "issue_type": "Dust and Air Pollution from Construction Site",
+    "keywords": ["dust pollution", "air quality", "construction site", "GHMC environment"],
+    "channels": ["GHMC Environment and Sanitation Wing"],
+    "contact_info": "GHMC Environment Department.",
+    "mock_sla": "Enforcement team investigates within 48 hours for site-specific violations (e.g., lack of green net)."
+  },
+  {
+    "grievance_id": "GRIEV_025",
+    "issue_type": "Improper Functioning of Foot Over Bridge (FOB) / Subway",
+    "keywords": ["foot over bridge", "FOB", "subway", "broken lift", "poor maintenance"],
+    "channels": ["GHMC Maintenance and Infrastructure"],
+    "contact_info": "GHMC Engineering Department.",
+    "mock_sla": "Maintenance for electrical faults (lifts/lights) is typically outsourced; resolution 3-7 days."
+  },
+  {
+    "grievance_id": "GRIEV_026",
+    "issue_type": "Vandalism of Public Property",
+    "keywords": ["vandalism", "public property", "graffiti", "damage", "park property"],
+    "channels": ["GHMC Security / Local Police"],
+    "contact_info": "GHMC Helpline / Nearest Police Station.",
+    "mock_sla": "Repairs are scheduled immediately; Police investigation for criminal damage."
+  },
+  {
+    "grievance_id": "GRIEV_027",
+    "issue_type": "Lack of Drinking Water Facility (Public Taps)",
+    "keywords": ["drinking water", "public tap", "no water", "hand pump", "HMWSSB"],
+    "channels": ["HMWSSB Public Relations"],
+    "contact_info": "HMWSSB Customer Service: 155313.",
+    "mock_sla": "Water delivery tanker services are dispatched upon high-priority requests; public facility repair in 48 hours."
+  },
+  {
+    "grievance_id": "GRIEV_028",
+    "issue_type": "Unclaimed Deceased Animal Removal",
+    "keywords": ["dead animal", "unclaimed", "deceased dog", "roadside", "removal"],
+    "channels": ["GHMC Veterinary Department (Priority Health Risk)"],
+    "contact_info": "Veterinary Section Helpline.",
+    "mock_sla": "High-priority sanitation risk; removal team dispatched within 2 hours."
+  },
+  {
+    "grievance_id": "GRIEV_029",
+    "issue_type": "Hawker / Vendor Operating Outside Designated Zone",
+    "keywords": ["hawker", "street vendor", "vending zone violation", "road encroachment"],
+    "channels": ["GHMC Enforcement Wing (EVDM)"],
+    "contact_info": "GHMC EVDM Cell.",
+    "mock_sla": "Enforcement drives are conducted weekly; specific complaints are addressed within 72 hours."
+  },
+  {
+    "grievance_id": "GRIEV_030",
+    "issue_type": "Illegal Sale of Banned Plastics / Hazardous Materials",
+    "keywords": ["banned plastic", "hazardous material", "illegal sale", "environment violation"],
+    "channels": ["GHMC Environment Wing / Enforcement"],
+    "contact_info": "GHMC Health and Environment Department.",
+    "mock_sla": "Confidential investigation initiated; raid/enforcement action planned within 7 days."
+  }
+]

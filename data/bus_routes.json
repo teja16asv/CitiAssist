@@ -1,0 +1,432 @@
+[
+  {
+    "route_id": "BUS_R_10H",
+    "route_number": "10H",
+    "origin": "Koti Women's College",
+    "destination": "Secunderabad Railway Station",
+    "keywords": ["bus", "10H", "Koti", "Secunderabad", "Paradise", "Tank Bund"],
+    "major_stops": ["Koti", "Abids", "Basheerbagh", "Lower Tank Bund", "Tank Bund", "Paradise", "Secunderabad Railway Station"],
+    "frequency": "Buses run every 10-15 minutes, starting at 5:00 AM.",
+    "mock_live_status": "Bus 10H is running 10 minutes behind schedule due to heavy evening traffic near Basheerbagh. Expect a delay."
+  },
+  {
+    "route_id": "BUS_R_5K",
+    "route_number": "5K",
+    "origin": "Secunderabad",
+    "destination": "Mehdipatnam",
+    "keywords": ["bus", "5K", "Secunderabad", "Mehdipatnam", "Punjagutta", "Lakdi Ka Pul"],
+    "major_stops": ["Secunderabad", "Begumpet", "Punjagutta", "Khairatabad", "Lakdi Ka Pul", "Mehdipatnam"],
+    "frequency": "Frequency is high, running every 8-12 minutes.",
+    "mock_live_status": "No delays reported. All 5K buses are running on time."
+  },
+  {
+    "route_id": "BUS_R_127K",
+    "route_number": "127K",
+    "origin": "Koti",
+    "destination": "Kondapur (Wipro Circle)",
+    "keywords": ["bus", "127K", "Koti", "Kondapur", "Gachibowli", "IT corridor", "Wipro"],
+    "major_stops": ["Koti", "Mehdipatnam", "Toli Chowki", "Gachibowli", "Kondapur", "Wipro Circle"],
+    "frequency": "High frequency (every 10 minutes) during morning and evening rush hours.",
+    "mock_live_status": "Traffic alert: Bus 127K currently delayed by 20 minutes near Gachibowli due to a breakdown ahead."
+  },
+  {
+    "route_id": "BUS_R_218",
+    "route_number": "218",
+    "origin": "Koti",
+    "destination": "L.B. Nagar",
+    "keywords": ["bus", "218", "Koti", "L.B. Nagar", "Dilsukhnagar", "Malakpet"],
+    "major_stops": ["Koti","Kukatpally", "Afzalgunj", "Chaderghat", "Malakpet", "Dilsukhnagar", "L.B. Nagar"],
+    "frequency": "Every 7-10 minutes. A key route connecting the old city to the suburbs.",
+    "mock_live_status": "Running smoothly. Next bus expected at Dilsukhnagar in 5 minutes."
+  },
+  {
+    "route_id": "BUS_R_G",
+    "route_number": "G",
+    "origin": "Jubilee Bus Station (JBS)",
+    "destination": "Patancheru",
+    "keywords": ["bus", "G", "JBS", "Patancheru", "BHEL", "Miyapur"],
+    "major_stops": ["JBS", "Secunderabad", "Paradise", "Ameerpet", "Kukatpally", "Miyapur", "Patancheru"],
+    "frequency": "Every 15-20 minutes.",
+    "mock_live_status": "Normal service. Current location of Bus 'G': near Ameerpet."
+  },
+  {
+    "route_id": "BUS_R_M1",
+    "route_number": "M1",
+    "origin": "Miyapur",
+    "destination": "LB Nagar",
+    "keywords": ["bus", "M1", "Miyapur", "LB Nagar", "Outer Ring Road", "via ORR"],
+    "major_stops": ["Miyapur", "JNTU", "Gachibowli (Exit 19)", "L.B. Nagar"],
+    "frequency": "Limited stops, runs every 30 minutes.",
+    "mock_live_status": "Expected wait time at Miyapur is 15 minutes for the next bus."
+  },
+  {
+    "route_id": "BUS_R_AIR_EX",
+    "route_number": "Airport Express",
+    "origin": "Jubilee Bus Station (JBS)",
+    "destination": "RGIA Airport",
+    "keywords": ["bus", "airport", "RGIA", "express", "pushpak", "air", "JBS"],
+    "major_stops": ["JBS", "Secunderabad", "Mehdipatnam", "L.B. Nagar", "Rajiv Gandhi International Airport"],
+    "frequency": "Runs 24/7, every 60 minutes.",
+    "mock_live_status": "The 7:00 PM bus from JBS to RGIA is on track for timely departure."
+  },
+  {
+    "route_id": "BUS_R_45",
+    "route_number": "45",
+    "origin": "Afzalgunj",
+    "destination": "ECIL X Road",
+    "keywords": ["bus", "45", "Afzalgunj", "ECIL", "Tarnaka", "Vidya Nagar"],
+    "major_stops": ["Afzalgunj", "Koti", "Sultan Bazar", "Vidya Nagar", "Tarnaka", "Habsiguda", "ECIL X Road"],
+    "frequency": "Every 15 minutes.",
+    "mock_live_status": "Heavy traffic on the Tarnaka stretch. Buses on Route 45 may be delayed by up to 10 minutes."
+  },
+  {
+    "route_id": "BUS_R_90",
+    "route_number": "90",
+    "origin": "Secunderabad",
+    "destination": "Jeedimetla",
+    "keywords": ["bus", "90", "Secunderabad", "Jeedimetla", "Kukatpally", "Balanagar"],
+    "major_stops": ["Secunderabad", "Begumpet", "Balanagar", "Quthbullapur", "Jeedimetla"],
+    "frequency": "Every 20 minutes.",
+    "mock_live_status": "All good. Current buses are maintaining schedule on Route 90."
+  },
+  {
+    "route_id": "BUS_R_19M",
+    "route_number": "19M",
+    "origin": "Mehdipatnam",
+    "destination": "Uppal",
+    "keywords": ["bus", "19M", "Mehdipatnam", "Uppal", "Nampally", "Musheerabad"],
+    "major_stops": ["Mehdipatnam", "Nampally", "Kachiguda", "Musheerabad", "Tarnaka", "Uppal"],
+    "frequency": "Every 12-18 minutes.",
+    "mock_live_status": "Next bus is approaching Nampally and is currently 2 minutes early."
+  },
+  {
+    "route_id": "BUS_R_1K",
+    "route_number": "1K",
+    "origin": "Koti",
+    "destination": "Kushai Guda",
+    "keywords": ["bus", "1K", "Koti", "Kushai Guda", "Tarnaka", "OU"],
+    "major_stops": ["Koti", "Afzalgunj", "RTC 'X' Road", "Tarnaka", "Habsiguda", "Kushai Guda"],
+    "frequency": "Every 10 minutes. High volume city centre route.",
+    "mock_live_status": "No delays reported. All 1K buses are running on time."
+  },
+  {
+    "route_id": "BUS_R_90L",
+    "route_number": "90L",
+    "origin": "L.B. Nagar Ring Road",
+    "destination": "Suchitra X Road",
+    "keywords": ["bus", "90L", "LB Nagar", "Suchitra", "Secunderabad"],
+    "major_stops": ["LB Nagar", "Kothapet", "Dilsukhnagar", "Secunderabad", "Tirumalgiri", "Suchitra X Road"],
+    "frequency": "Every 20-30 minutes, covering a long distance.",
+    "mock_live_status": "Expected wait time at LB Nagar is 25 minutes for the next bus due to the route length."
+  },
+  {
+    "route_id": "BUS_R_219",
+    "route_number": "219",
+    "origin": "Patancheru Bus Terminal",
+    "destination": "Secunderabad Railway Station",
+    "keywords": ["bus", "219", "Patancheru", "Secunderabad", "BHEL", "KPHB"],
+    "major_stops": ["Patancheru","Kukatpally", "BHEL", "Miyapur", "KPHB", "Balanagar", "Secunderabad Railway Station"],
+    "frequency": "High frequency, especially during office hours.",
+    "mock_live_status": "Traffic alert near KPHB. Bus 219 delayed by approximately 15 minutes."
+  },
+  {
+    "route_id": "BUS_R_104M",
+    "route_number": "104M",
+    "origin": "Medchal",
+    "destination": "Mehdipatnam",
+    "keywords": ["bus", "104M", "Medchal", "Mehdipatnam", "Suchitra", "JBS"],
+    "major_stops": ["Medchal", "Suchitra", "JBS", "Paradise", "Panjagutta", "Mehdipatnam"],
+    "frequency": "Every 30-40 minutes (Inter-city cum city route).",
+    "mock_live_status": "Bus is 5 minutes ahead of schedule from Medchal. Arriving at JBS soon."
+  },
+  {
+    "route_id": "BUS_R_1V",
+    "route_number": "1V",
+    "origin": "NGO's Colony (Vanasthalipuram)",
+    "destination": "Secunderabad",
+    "keywords": ["bus", "1V", "NGO Colony", "Vanasthalipuram", "Secunderabad", "Koti"],
+    "major_stops": ["NGO's Colony", "LB Nagar", "Dilsukhnagar", "Koti", "RTC X Road", "Secunderabad"],
+    "frequency": "Every 15-20 minutes.",
+    "mock_live_status": "Running smoothly. Current location: approaching Dilsukhnagar."
+  },
+  {
+    "route_id": "BUS_R_49",
+    "route_number": "49",
+    "origin": "Secunderabad Station",
+    "destination": "Gachibowli",
+    "keywords": ["bus", "49", "Secunderabad", "Gachibowli", "Hitec City", "IT Corridor"],
+    "major_stops": ["Secunderabad", "Begumpet", "Punjagutta", "Masab Tank", "Toli Chowki", "Gachibowli"],
+    "frequency": "High-demand route, every 10 minutes during peak hours.",
+    "mock_live_status": "Peak hour rush. Bus is heavily crowded. Delayed by 7 minutes at Begumpet."
+  },
+  {
+    "route_id": "BUS_R_72J",
+    "route_number": "72J",
+    "origin": "JNTU (Kukatpally)",
+    "destination": "Dilsukhnagar",
+    "keywords": ["bus", "72J", "JNTU", "Dilsukhnagar", "Erragadda", "Ameerpet"],
+    "major_stops": ["JNTU", "KPHB", "Erragadda", "Ameerpet", "RTC X Road", "Dilsukhnagar"],
+    "frequency": "Every 15 minutes, connecting two major hubs.",
+    "mock_live_status": "Next bus is 3 minutes away from Ameerpet."
+  },
+  {
+    "route_id": "BUS_R_100",
+    "route_number": "100",
+    "origin": "Koti",
+    "destination": "L.B. Nagar (Vanasthalipuram)",
+    "keywords": ["bus", "100", "Koti", "LB Nagar", "Malakpet", "Dilsukhnagar"],
+    "major_stops": ["Koti", "Malakpet", "Moosarambagh", "Dilsukhnagar", "Kothapet", "LB Nagar"],
+    "frequency": "Very high frequency, running every 5-8 minutes.",
+    "mock_live_status": "Service running smoothly with no exceptional delays."
+  },
+  {
+    "route_id": "BUS_R_8A",
+    "route_number": "8A",
+    "origin": "Secunderabad Station",
+    "destination": "Charminar",
+    "keywords": ["bus", "8A", "Secunderabad", "Charminar", "Abids", "Old City"],
+    "major_stops": ["Secunderabad", "Tank Bund", "Abids", "Afzalgunj", "High Court", "Charminar"],
+    "frequency": "Runs every 10 minutes.",
+    "mock_live_status": "Bus is currently passing Abids. Heavy congestion expected near Afzalgunj."
+  },
+  {
+    "route_id": "BUS_R_102C",
+    "route_number": "102C",
+    "origin": "Koti",
+    "destination": "Jeedimetla",
+    "keywords": ["bus", "102C", "Koti", "Jeedimetla", "Balanagar", "Quthbullapur"],
+    "major_stops": ["Koti", "Abids", "Nampally", "Ameerpet", "Balanagar", "Jeedimetla"],
+    "frequency": "Every 20 minutes.",
+    "mock_live_status": "Bus 102C has a mechanical issue; temporary service interruption. Next available bus is 40 minutes away."
+  },
+  {
+    "route_id": "BUS_R_47Y/216",
+    "route_number": "47Y/216",
+    "origin": "Koti",
+    "destination": "Yadagirigutta",
+    "keywords": ["bus", "47Y", "216", "Koti", "Yadagirigutta", "pilgrimage", "long distance"],
+    "major_stops": ["Koti", "Secunderabad", "Uppal", "Bibinagar", "Yadagirigutta"],
+    "frequency": "Infrequent (4-5 services per day). Check specific schedule.",
+    "mock_live_status": "The morning service (7:30 AM) is fully booked. Next availability is the 12:30 PM service."
+  },
+  {
+    "route_id": "BUS_R_16A",
+    "route_number": "16A",
+    "origin": "Secunderabad Station",
+    "destination": "Uppal Bus Terminal",
+    "keywords": ["bus", "16A", "Secunderabad", "Uppal", "Mettuguda", "Tarnaka"],
+    "major_stops": ["Secunderabad", "Mettuguda", "Tarnaka", "Habsiguda", "Uppal"],
+    "frequency": "High frequency (every 5-10 minutes). Primary Metro feeder route.",
+    "mock_live_status": "Heavy rush due to Metro disruption. Buses running at 5-minute intervals."
+  },
+  {
+    "route_id": "BUS_R_12M",
+    "route_number": "12M",
+    "origin": "Mehdipatnam",
+    "destination": "ECIL X Road",
+    "keywords": ["bus", "12M", "Mehdipatnam", "ECIL", "Toli Chowki", "Nampally"],
+    "major_stops": ["Mehdipatnam", "Masab Tank", "Nampally", "Koti", "Vidyanagar", "ECIL X Road"],
+    "frequency": "Every 15-20 minutes.",
+    "mock_live_status": "Bus 12M is running 8 minutes late due to scheduled road works near Nampally."
+  },
+  {
+    "route_id": "BUS_R_226",
+    "route_number": "226",
+    "origin": "Koti",
+    "destination": "Chevella",
+    "keywords": ["bus", "226", "Koti", "Chevella", "Outer Ring Road", "long distance"],
+    "major_stops": ["Koti", "Mehdipatnam", "Rajendranagar", "Himayathsagar", "Chevella"],
+    "frequency": "Infrequent (Peak-hour service only). Check specific schedule.",
+    "mock_live_status": "Next departure from Koti is 5:30 PM (Peak Hour Service). Check schedule for morning."
+  },
+  {
+    "route_id": "BUS_R_33",
+    "route_number": "33",
+    "origin": "Afzalgunj",
+    "destination": "Tarnaka",
+    "keywords": ["bus", "33", "Afzalgunj", "Tarnaka", "Kachiguda", "Varthaman Nagar"],
+    "major_stops": ["Afzalgunj", "Koti", "Sultain Bazar", "Kachiguda", "Vidyanagar", "Tarnaka"],
+    "frequency": "Every 10-15 minutes.",
+    "mock_live_status": "Traffic alert near Koti. Buses are facing minor delays (3-5 minutes)."
+  },
+  {
+    "route_id": "BUS_R_80",
+    "route_number": "80",
+    "origin": "Secunderabad",
+    "destination": "Begumpet (via Bowenpally)",
+    "keywords": ["bus", "80", "Secunderabad", "Begumpet", "Bowenpally", "Balancing link"],
+    "major_stops": ["Secunderabad", "Patny", "Balamrai", "Bowenpally", "Begumpet"],
+    "frequency": "Every 20 minutes.",
+    "mock_live_status": "Running smoothly. No delays reported on this route."
+  },
+  {
+    "route_id": "BUS_R_45H",
+    "route_number": "45H",
+    "origin": "ECIL X Road",
+    "destination": "Jubilee Hills Check Post",
+    "keywords": ["bus", "45H", "ECIL", "Jubilee Hills", "Punjagutta", "Banjara Hills"],
+    "major_stops": ["ECIL X Road", "Tarnaka", "Begumpet", "Punjagutta", "Jubilee Hills Check Post"],
+    "frequency": "A key route linking the eastern and western suburbs, running every 20-25 minutes.",
+    "mock_live_status": "Bus 45H delayed by 15 minutes near Punjagutta due to accident clearance."
+  },
+  {
+    "route_id": "BUS_R_113K",
+    "route_number": "113K",
+    "origin": "Uppal Depot",
+    "destination": "Kukatpally Housing Board (KPHB)",
+    "keywords": ["bus", "113K", "Uppal", "KPHB", "Ameerpet", "RTC X Road"],
+    "major_stops": ["Uppal Depot", "Ramanthapur", "RTC X Road", "Ameerpet", "Erragadda", "KPHB"],
+    "frequency": "High frequency, connecting major eastern and western commercial areas.",
+    "mock_live_status": "Service running at full capacity due to office hours. Next bus is 7 minutes away."
+  },
+  {
+    "route_id": "BUS_R_277",
+    "route_number": "277",
+    "origin": "Afzalgunj",
+    "destination": "Kondapur",
+    "keywords": ["bus", "277", "Afzalgunj", "Kondapur", "Mehdipatnam", "IT Corridor"],
+    "major_stops": ["Afzalgunj", "Mehdipatnam", "Masab Tank", "Toli Chowki", "Gachibowli", "Kondapur"],
+    "frequency": "Every 15 minutes.",
+    "mock_live_status": "All buses are running on time."
+  },
+  {
+    "route_id": "BUS_R_5M",
+    "route_number": "5M",
+    "origin": "Mehdipatnam",
+    "destination": "Moula Ali",
+    "keywords": ["bus", "5M", "Mehdipatnam", "Moula Ali", "Secunderabad", "Trimulgherry"],
+    "major_stops": ["Mehdipatnam", "Lumbini Park", "Secunderabad", "Tirumalgiri", "Moula Ali"],
+    "frequency": "Every 25 minutes.",
+    "mock_live_status": "Bus 5M has just left Secunderabad Station. Expected at Trimulgherry in 10 minutes."
+  },
+  {
+    "route_id": "BUS_R_9X",
+    "route_number": "9X",
+    "origin": "Mehdipatnam",
+    "destination": "Koti",
+    "keywords": ["bus", "9X", "Mehdipatnam", "Koti", "Masab Tank", "Lakdi Ka Pul"],
+    "major_stops": ["Mehdipatnam", "Masab Tank", "Lakdi Ka Pul", "Abids", "Koti"],
+    "frequency": "Very high frequency, runs every 5-7 minutes.",
+    "mock_live_status": "Running smoothly, next bus from Mehdipatnam expected in 4 minutes."
+  },
+  {
+    "route_id": "BUS_R_220",
+    "route_number": "220",
+    "origin": "Secunderabad",
+    "destination": "Medchal",
+    "keywords": ["bus", "220", "Secunderabad", "Medchal", "Kompally", "outskirts"],
+    "major_stops": ["Secunderabad", "Tirumalgiri", "Kompally", "Medchal"],
+    "frequency": "Every 30 minutes, connecting city to the northern outskirts.",
+    "mock_live_status": "Bus 220 is running on schedule. Currently near Kompally."
+  },
+  {
+    "route_id": "BUS_R_272",
+    "route_number": "272",
+    "origin": "Secunderabad",
+    "destination": "Laxmi Nagar (Upperpally)",
+    "keywords": ["bus", "272", "Secunderabad", "Upperpally", "Aram Ghar", "Attapur"],
+    "major_stops": ["Secunderabad", "Koti", "Afzalgunj", "Mehdipatnam", "Attapur", "Upperpally"],
+    "frequency": "Every 15-20 minutes.",
+    "mock_live_status": "Bus 272 is approaching Attapur. Expect minor traffic delays."
+  },
+  {
+    "route_id": "BUS_R_10KJ",
+    "route_number": "10KJ",
+    "origin": "Koti",
+    "destination": "Jeedimetla",
+    "keywords": ["bus", "10KJ", "Koti", "Jeedimetla", "Kukatpally", "Punjagutta"],
+    "major_stops": ["Koti", "Nampally", "Punjagutta", "Balanagar", "Jeedimetla"],
+    "frequency": "Every 25 minutes.",
+    "mock_live_status": "No delays reported. Current bus is running slightly ahead of time."
+  },
+  {
+    "route_id": "BUS_R_224S",
+    "route_number": "224S",
+    "origin": "Secunderabad",
+    "destination": "Shamshabad (RGIA - Outer)",
+    "keywords": ["bus", "224S", "Secunderabad", "Shamshabad", "airport road", "long route"],
+    "major_stops": ["Secunderabad", "L.B. Nagar", "Hayathnagar", "Shamshabad"],
+    "frequency": "Only a few daily services.",
+    "mock_live_status": "The 6:00 AM service has departed. Next is 1:00 PM."
+  },
+  {
+    "route_id": "BUS_R_24S",
+    "route_number": "24S",
+    "origin": "Secunderabad",
+    "destination": "BHEL",
+    "keywords": ["bus", "24S", "Secunderabad", "BHEL", "Miyapur", "Chandanagar"],
+    "major_stops": ["Secunderabad", "Erragadda", "Miyapur", "Chandanagar", "BHEL"],
+    "frequency": "Every 12-15 minutes.",
+    "mock_live_status": "Traffic alert near Erragadda. Bus 24S delayed by 10 minutes."
+  },
+  {
+    "route_id": "BUS_R_3S",
+    "route_number": "3S",
+    "origin": "Secunderabad",
+    "destination": "Salarjung Museum",
+    "keywords": ["bus", "3S", "Secunderabad", "Salarjung Museum", "Charminar", "tourist"],
+    "major_stops": ["Secunderabad", "Koti", "Afzalgunj", "Charminar", "Salarjung Museum"],
+    "frequency": "Every 10 minutes.",
+    "mock_live_status": "Bus 3S is currently approaching Charminar. Expect crowds."
+  },
+  {
+    "route_id": "BUS_R_18",
+    "route_number": "18",
+    "origin": "Koti",
+    "destination": "Borabanda",
+    "keywords": ["bus", "18", "Koti", "Borabanda", "Punjagutta", "Jubilee Hills"],
+    "major_stops": ["Koti", "Punjagutta", "Jubilee Hills Check Post", "Borabanda"],
+    "frequency": "Every 20 minutes.",
+    "mock_live_status": "No delays reported. Running on schedule."
+  },
+  {
+    "route_id": "BUS_R_136",
+    "route_number": "136",
+    "origin": "Secunderabad",
+    "destination": "Sainikpuri",
+    "keywords": ["bus", "136", "Secunderabad", "Sainikpuri", "Neredmet", "military"],
+    "major_stops": ["Secunderabad", "Tirumalgiri", "Neredmet", "Sainikpuri"],
+    "frequency": "Every 15 minutes.",
+    "mock_live_status": "Bus 136 is maintaining schedule."
+  },
+  {
+    "route_id": "BUS_R_288",
+    "route_number": "288",
+    "origin": "Koti",
+    "destination": "Hayathnagar",
+    "keywords": ["bus", "288", "Koti", "Hayathnagar", "L.B. Nagar", "Chaitanyapuri"],
+    "major_stops": ["Koti", "Dilsukhnagar", "L.B. Nagar", "Vanasthalipuram", "Hayathnagar"],
+    "frequency": "Every 10-12 minutes.",
+    "mock_live_status": "High demand route. Next bus is 5 minutes away from Dilsukhnagar."
+  },
+  {
+    "route_id": "BUS_R_272C",
+    "route_number": "272C",
+    "origin": "Chintal",
+    "destination": "Gandimaisamma",
+    "keywords": ["bus", "272C", "Chintal", "Gandimaisamma", "Jeedimetla", "Suraram"],
+    "major_stops": ["Chintal", "Balanagar", "Jeedimetla", "Suraram", "Gandimaisamma"],
+    "frequency": "Every 20-25 minutes.",
+    "mock_live_status": "Moderate demand route. Next bus expected near Jeedimetla in 8 minutes."
+  },
+  {
+    "route_id": "BUS_R_229",
+    "route_number": "229",
+    "origin": "Chintal",
+    "destination": "Medchal",
+    "keywords": ["bus", "229", "Chintal", "Medchal", "Gandimaisamma", "Kompally"],
+    "major_stops": ["Chintal", "Jeedimetla", "Suraram", "Gandimaisamma", "Kompally", "Medchal"],
+    "frequency": "Every 30 minutes.",
+    "mock_live_status": "On schedule. Next service departs Chintal in 12 minutes."
+  },
+  {
+    "route_id": "BUS_R_211M",
+    "route_number": "211M",
+    "origin": "Secunderabad",
+    "destination": "Gandimaisamma",
+    "keywords": ["bus", "211M", "Secunderabad", "Gandimaisamma", "Jeedimetla", "Suraram"],
+    "major_stops": ["Secunderabad", "Balanagar", "Jeedimetla", "Suraram", "Gandimaisamma"],
+    "frequency": "Every 25-30 minutes.",
+    "mock_live_status": "Low traffic currently. Next bus is near Balanagar."
+  }
+]

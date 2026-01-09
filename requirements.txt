@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+google-genai # For the LLM integration
+chromadb                 # The Vector Database
+sentence-transformers    # Hugging Face Embedding Model (Encoder)
+torch                    # Dependency for sentence-transformers
+numpy
